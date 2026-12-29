@@ -63,10 +63,13 @@
     ],
     "dotnet.projects.enableAutomaticRestore": false,
     "vim.useSystemClipboard": true,
-    
+
     "vim.handleKeys": {
     "<C-p>": false,
     "<C-b>": false,
     "<C-j>": false
+    },
+    "chat.tools.terminal.autoApprove": {
+        "unity": true
     }
 }
